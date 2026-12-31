@@ -1,4 +1,4 @@
-# "Attention Is All You Need"
+# Understanding Transformers: "Attention Is All You Need"
 
 "Attention Is All You Need" is a groundbreaking research paper published in 2017 by Ashish Vaswani et al. It introduced the Transformer model, a novel neural network architecture that has since become the foundation of many modern advancements in machine learning, particularly in natural language processing (NLP).
 
